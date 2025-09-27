@@ -41,8 +41,8 @@ The project is built and ready for deployment. You can run it locally using the 
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd ielts-institute
+   git clone https://github.com/imshubham07/Baby-Code-Assignment.git
+   cd Baby-Code-Assignment
    ```
 
 2. **Install dependencies**
